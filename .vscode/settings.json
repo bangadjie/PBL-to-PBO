@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "TitipinVerifikasiKlaim/lib/postgresql-42.7.4.jar"
+    ]
+}

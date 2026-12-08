@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "TitipinVerifikasiKlaim/src"
+    ],
+    "java.project.referencedLibraries": [
+        "TitipinVerifikasiKlaim/lib/**/*.jar"
+    ]
+}
