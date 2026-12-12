@@ -60,7 +60,7 @@ public class FrmVerifikasiKlaim extends JFrame {
     private void initComponents() {
         setTitle("TITIPIN - Verifikasi Klaim Petugas (" + adminNim + ")");
         setSize(850, 560);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLayout(new BorderLayout(10, 10));
 
         JPanel pnlForm = new JPanel(new GridLayout(7, 2, 8, 8));
