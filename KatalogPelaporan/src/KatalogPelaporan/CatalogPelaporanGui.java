@@ -10,8 +10,8 @@ import javax.swing.table.DefaultTableModel;
 
 public class CatalogPelaporanGui extends JFrame {
     private static final String DB_URL = "jdbc:postgresql://localhost:5432/titipin";
-    private static final String DB_USER = "hafiz";
-    private static final String DB_PASS = "mesebehcupwoi";
+    private static final String DB_USER = "postgres";
+    private static final String DB_PASS = "1234";
 
     private final DatabaseConnectionFactory connectionFactory;
 
@@ -56,7 +56,7 @@ public class CatalogPelaporanGui extends JFrame {
     }
 
     private void initComponents() {
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setSize(980, 680);
         setLocationRelativeTo(null);
         setLayout(new BorderLayout(8, 8));
