@@ -66,7 +66,7 @@ public class FrmAuthRole extends JFrame {
     private void initComponents() {
         setTitle("TITIPIN - Modul Pengguna, Autentikasi & Hak Akses Role");
         setSize(980, 650);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLayout(new BorderLayout(10, 10));
 
         // --- BAGIAN ATAS: LOGIN & REGISTRASI BERDAMPINGAN ---
