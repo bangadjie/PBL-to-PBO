@@ -66,7 +66,7 @@ public class FrmAnalitikLokasi extends JFrame {
     private void initComponents() {
         setTitle("TITIPIN - Modul Analitik, Lokasi & Pengaturan");
         setSize(900, 600);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
 
         JTabbedPane tabs = new JTabbedPane();
         tabs.addTab("Analitik & Ekspor", buatPanelAnalitik());
