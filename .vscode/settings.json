@@ -1,6 +1,17 @@
+// {
+//     "java.project.referencedLibraries": [
+//         "lib/**/*.jar",
+//         "TitipinVerifikasiKlaim/lib/postgresql-42.7.4.jar"
+//     ]
+// }
+
 {
+    "java.project.sourcePaths": [
+        "TitipinVerifikasiKlaim/src",
+        "TitipinAuthRole/src"
+    ],
     "java.project.referencedLibraries": [
-        "lib/**/*.jar",
-        "TitipinVerifikasiKlaim/lib/postgresql-42.7.4.jar"
+        "TitipinVerifikasiKlaim/lib/**/*.jar",
+        "TitipinAuthRole/lib/**/*.jar"
     ]
 }
